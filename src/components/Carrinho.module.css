@@ -8,11 +8,6 @@
   box-shadow: 0 4px 18px rgba(15, 35, 65, 0.08);;
 }
 
-.subtitulo {
-  margin: 6px 0 18px;
-  color: #575b69;
-  font-size: 0.95rem;
-}
 
 .listaProdutos {
   display: flex;
@@ -23,7 +18,6 @@
 
 .cardItem {
   display: flex;
-  align-items: center;
   justify-content: space-between;
   padding: 15px;
   border: 1px solid #eee;
@@ -39,7 +33,7 @@
 
 .infoProduto {
   flex: 1;
-  margin-left: 20px;
+  margin-right: 150px;
 }
 
 .infoProduto h3 {
